@@ -1,0 +1,28 @@
+CLAUDE.md
+.claude/
+
+# Node
+node_modules/
+dist/
+build/
+.env
+.env.local
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# AWS / secrets
+*.pem
+.aws/
+
+# Assignment related
+*.pdf
+PLAN*.md
